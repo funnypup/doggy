@@ -80,9 +80,12 @@ dnf5 -y install \
     openrgb-udev-rules \
     xwiimote-ng \
     fastfetch \
+    hyfetch \
     glow \
     gum \
     vim \
+    helix \
+    helium \
     msedit \
     cockpit-networkmanager \
     cockpit-podman \
