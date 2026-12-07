@@ -1,7 +1,7 @@
 name: Publish Steam Bootstrap
 on:
-  schedule:
-    - cron: "0 4 1 * *" # 4:00 utc on the 1st of every month
+  #schedule:
+  #  - cron: "0 4 1 * *" # 4:00 utc on the 1st of every month
   push:
     branches:
       - testing
